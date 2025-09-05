@@ -59,13 +59,11 @@ app.delete('/api/comments/:id', async (req, res) => {
   res.json({ ok: true })
 })
 
-// Users (for @mentions)
 app.get('/api/users', async (_req, res) => {
   const data = await readJSON(USERS)
   res.json(data)
 })
 
-// Uploads (drag & drop)
 const storage = multer.diskStorage({
   destination: function (req, file, cb) {
     const isImage = file.mimetype.startsWith('image/')
@@ -78,7 +76,7 @@ const storage = multer.diskStorage({
     cb(null, `${uuid()}${ext}`)
   }
 })
-const upload = multer({ storage, limits: { fileSize: 10 * 1024 * 1024 } }) // 10MB
+const upload = multer({ storage, limits: { fileSize: 10 * 1024 * 1024 } })
 
 app.post('/api/upload', upload.array('files', 5), async (req, res) => {
   const files = req.files || []

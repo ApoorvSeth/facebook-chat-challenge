@@ -10,5 +10,4 @@ export const uploadFiles = async (files: File[], userId: string) => {
   return res.json() as Promise<{ ok: boolean; attachments: any[] }>
 }
 
-// (If needed, an endpoint to get all attachments)
 export const getAttachments = () => fetchJSON<AttachmentsState>('/api/attachments')

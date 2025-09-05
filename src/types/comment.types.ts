@@ -4,7 +4,7 @@ export interface Comment {
   id: string
   parentId: string | null
   authorId: string
-  content: string // markdown + @mentions plaintext; we'll render mentions
+  content: string
   timestamp: string
   attachments: string[]
   reactions: ReactionMap
