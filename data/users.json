@@ -1,0 +1,21 @@
+{
+    "users": {
+      "user_001": {
+        "id": "user_001",
+        "username": "jane_smith",
+        "displayName": "Jane Smith",
+        "avatar": "avatars/jane_smith.jpg",
+        "isOnline": true,
+        "lastSeen": "2024-01-15T10:29:00Z"
+      },
+      "user_002": {
+        "id": "user_002",
+        "username": "john_doe",
+        "displayName": "John Doe",
+        "avatar": "avatars/john_doe.jpg",
+        "isOnline": false,
+        "lastSeen": "2024-01-15T09:10:00Z"
+      }
+    }
+  }
+  
