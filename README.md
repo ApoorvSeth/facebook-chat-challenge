@@ -182,18 +182,21 @@ npm run test:coverage # text + HTML report at coverage/
 
 ---
 
-## Demo Screenshots & GIFs
-
-> Place assets under `docs/assets/` and reference them here.
-
 ### Screenshots
 
+**Threaded replies** 
 ![Threaded replies](docs/assets/threaded-replies.png)
+**Markdown formattinig** 
 ![Markdown formattinig](docs/assets/markdown-formatting.png)
+**Emoji picker** 
 ![Emoji picker](docs/assets/emoji-picker.png)
+**Attachments** 
 ![Attachments](docs/assets/attachments.png)
+**Threaded-expanded** 
 ![Thread expanded](docs/assets/thread-expanded.png)
+**Threaded-collapsed** 
 ![Thread collapsed](docs/assets/thread-collapsed.png)
+**Nested thread collapsed** 
 ![Nested thread](docs/assets/nested-thread-collapsed.png)
 
 ---
