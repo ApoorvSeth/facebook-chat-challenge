@@ -1,4 +1,19 @@
 {
-    "attachments": {}
+  "attachments": {
+    "09abafb0-4494-499d-9511-2589d22a05c5": {
+      "id": "09abafb0-4494-499d-9511-2589d22a05c5",
+      "filename": "66d734d7-a73e-4308-a9a4-36e37b0e7988.jpeg",
+      "originalName": "download.jpeg",
+      "path": "uploads/images/66d734d7-a73e-4308-a9a4-36e37b0e7988.jpeg",
+      "type": "image/jpeg",
+      "size": 15072,
+      "uploadedBy": "user_001",
+      "uploadedAt": "2025-09-06T05:02:44.028Z",
+      "metadata": {
+        "width": null,
+        "height": null,
+        "thumbnail": null
+      }
+    }
   }
-  
+}

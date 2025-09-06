@@ -1,5 +1,13 @@
 export type ReactionMap = Record<string, string[]> // emoji -> userIds
 
+export interface CreateCommentData {
+  parentId?: string
+  content: string
+  attachments?: string[]
+  mentions?: string[]
+  authorId: string
+}
+
 export interface Comment {
   id: string
   parentId: string | null

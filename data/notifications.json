@@ -1,0 +1,20 @@
+{
+  "notifications": [
+    {
+      "id": "notif_gh1q0kt",
+      "userId": "user_002",
+      "actorId": "user_001",
+      "commentId": "comment_csozua3",
+      "createdAt": "2025-09-06T04:59:35.925Z",
+      "read": false
+    },
+    {
+      "id": "notif_ev3qvqg",
+      "userId": "user_001",
+      "actorId": "user_002",
+      "commentId": "comment_lqh2fty",
+      "createdAt": "2025-09-06T04:59:35.925Z",
+      "read": false
+    }
+  ]
+}

@@ -1,8 +1,93 @@
 {
-    "comments": {},
-    "metadata": {
-      "totalComments": 0,
-      "lastUpdated": "2024-01-01T00:00:00Z"
+  "comments": {
+    "comment_csozua3": {
+      "id": "comment_csozua3",
+      "parentId": null,
+      "authorId": "user_001",
+      "content": "Hello **world**! @Jane Doe welcome 🎉",
+      "timestamp": "2025-09-06T04:59:35.925Z",
+      "attachments": [],
+      "reactions": {},
+      "mentions": [],
+      "isEdited": false,
+      "editedAt": null,
+      "replies": [
+        "comment_lqh2fty",
+        "comment_mf7srveh_b4vj1"
+      ]
+    },
+    "comment_lqh2fty": {
+      "id": "comment_lqh2fty",
+      "parentId": "comment_csozua3",
+      "authorId": "user_002",
+      "content": "Thanks! replying to @me",
+      "timestamp": "2025-09-06T04:59:35.925Z",
+      "attachments": [],
+      "reactions": {},
+      "mentions": [
+        "user_001"
+      ],
+      "isEdited": false,
+      "editedAt": null,
+      "replies": []
+    },
+    "comment_mf7srdel_qcrcq": {
+      "id": "comment_mf7srdel_qcrcq",
+      "parentId": null,
+      "authorId": "user_001",
+      "content": "My first comment",
+      "timestamp": "2025-09-06T05:01:54.717Z",
+      "attachments": [],
+      "reactions": {},
+      "mentions": [],
+      "isEdited": false,
+      "editedAt": null,
+      "replies": []
+    },
+    "comment_mf7srk7a_tf7s7": {
+      "id": "comment_mf7srk7a_tf7s7",
+      "parentId": null,
+      "authorId": "user_001",
+      "content": "Hey @Jane Smith — try **bold**, _italic_, and a link: https://mywebiste.com",
+      "timestamp": "2025-09-06T05:02:03.525Z",
+      "attachments": [],
+      "reactions": {},
+      "mentions": [],
+      "isEdited": false,
+      "editedAt": null,
+      "replies": []
+    },
+    "comment_mf7srveh_b4vj1": {
+      "id": "comment_mf7srveh_b4vj1",
+      "parentId": "comment_csozua3",
+      "authorId": "user_001",
+      "content": "this is nested reply",
+      "timestamp": "2025-09-06T05:02:18.041Z",
+      "attachments": [],
+      "reactions": {},
+      "mentions": [],
+      "isEdited": false,
+      "editedAt": null,
+      "replies": []
+    },
+    "comment_mf7ssffw_nkm33": {
+      "id": "comment_mf7ssffw_nkm33",
+      "parentId": null,
+      "authorId": "user_001",
+      "content": "look at the screenshot",
+      "timestamp": "2025-09-06T05:02:44.012Z",
+      "attachments": [
+        "09abafb0-4494-499d-9511-2589d22a05c5"
+      ],
+      "reactions": {},
+      "mentions": [],
+      "isEdited": false,
+      "editedAt": null,
+      "replies": []
     }
+  },
+  "metadata": {
+    "totalComments": 6,
+    "lastUpdated": "2025-09-06T05:02:44.061Z"
   }
-  
+}
